@@ -1,0 +1,34 @@
+:root {
+    --background-color: #E58782;
+    --side-color: #EB9E9A;
+    --font-color: black;
+}
+
+* {
+    box-sizing: border-box;
+}
+
+body {
+    display: flex   ;
+    width: 100%;
+    height: 100%;
+    background-color: var(--background-color);
+    margin: 0;
+    padding: 0;
+}
+
+.anything-else {
+    width: 20%;
+    height: 100%;
+}
+
+.stupid-ass-moth {
+    position: fixed;
+    bottom: 0;
+    width: 20%;
+    float: left;
+}
+
+page {
+    display: none;
+}
